@@ -17,6 +17,8 @@ So I built the entire stack from scratch:
 - A REST API for monitoring and control
 - A plugin architecture for adding new devices or logic without rewiring the universe
 
+<img src="hardware.png" width="400">
+
 ## Repositories
 
 ### GardenIrrigation
@@ -26,8 +28,6 @@ https://github.com/vinthewrench/GardenIrrigation
 ### piotserver
 The software engine that ties the hardware together.  
 https://github.com/vinthewrench/piotserver
-
-<img src="hardware.png" width="400">
 
 ## How It Works
 - Hardware devices surface raw capability.  
